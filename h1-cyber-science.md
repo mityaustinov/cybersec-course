@@ -1,6 +1,6 @@
 # H1_CyberScience
 
-## Science hunt
+## a. Science hunt
 
 To find an article to review I used Google Scholar. In Cyber Security among other topics I'm particularly interested in social engineering, so I used "social engineering review article" search request to see first results. After that to speed-up the search and exclude results that don't meet the requirements I used next filters:
 
@@ -21,7 +21,7 @@ I decided to choose the article #1 for the next reasons:
 * brief review of the abstract showed that it gives a broad picture of phishing specifically, while others focus either on social engineering in general or on its linguistic aspect;
 * it is the most recent one.
 
-## Review of the article
+## b. Review the review
 
 **Gagniuc, P. A. (2026). Why educated users still click: a review on phishing and the limits of human judgment. *Computer Science Review,* 62, 101025.**\
 [https://doi.org/10.1016/j.cosrev.2026.101025](https://doi.org/10.1016/j.cosrev.2026.101025) \
@@ -73,7 +73,7 @@ The article focuses on phishing, a form of socail engineering, and aims to answe
 * How AI-generated phishing, deepfake voice attacks and multi-channel campaigns change the situation. The review leaves these mostly out because there is little long-term evidence yet (p. 3, 20–21).
 * The role of demographics is still an open question. Early studies linked age or technical skills to risk, but newer studies suggest that context and work role matter more (p. 13).
 
-## Threat modelling quickrun
+## c. Threat modelling quickrun
 
 NetStore, a large online and offline store that sells electronics and home appliances. It has about 800 employees, 2 million registered customers and a yearly revenue of about 500 million euros. Most sales happen online.
 
@@ -115,12 +115,12 @@ Partily solves the problem: delete data of customers who are inactive for over 3
 #### Accept
 The remaining risk of about 240 000 € per year.
 
-## Voluntary Bonus Tasks
-
-### Email alert
+## d. Email alert
+{: .voluntary}
 I set the alert using Google Scholar alerts.
 
-### Installing Linux on a virtual machine
+## e. Installing Linux on a virtual machine
+{: .voluntary}
 - Downloaded UTM Virtual machine software: [https://getutm.app](https://getutm.app)
 - Downloaded Kali Installer Image for x86_64: [https://www.kali.org/get-kali/#kali-installer-images](https://www.kali.org/get-kali/#kali-installer-images)
 - Installed UTM and then created virtual machine using Kali image.
@@ -135,7 +135,8 @@ I set the alert using Google Scholar alerts.
   <figcaption><em>Figure 2. Kali desktop with Terminal window opened</em></figcaption>
 </figure>
 
-### Technical puzzle
+## f. Technical puzzle
+{: .voluntary}
 I have seen and used such symbol sequences before. I thought that this must be a string encoded with Base64, so I used a command line to decode it:
 ```bash
 echo -n "==gCh8mclRFIs8GbsVGS" | base64 -d

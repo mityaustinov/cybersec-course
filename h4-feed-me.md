@@ -42,7 +42,7 @@ The main takeaway of KKO:2003:36 is that attempting to gain unauthorised access 
 
 ## a&ndash;e. Reader and feeds
 
-I have previously, as a [voluntary task](h2-scene.md#feed-reader) already installed [NetNewsWire](https://netnewswire.com/) RSS reader and subscribed to several feeds.
+I have previously, as a [voluntary task](h2-scene.md#f-feed-reader) already installed [NetNewsWire](https://netnewswire.com/) RSS reader and subscribed to several feeds.
 
 <figure>
   <img src="assets/images/netnewswire2.png" alt="NetNewsWire interface" width="800" />
@@ -56,12 +56,12 @@ I have previously, as a [voluntary task](h2-scene.md#feed-reader) already instal
 	* [Unit 42](https://unit42.paloaltonetworks.com/feed/) Recent updates on cyber security threats. I simply added `/feed` to the address I knew. 
 	* [NextJS Release Notes](https://github.com/vercel/next.js/releases.atom) and [React Release Notes](https://github.com/react/react/releases.atom) These are important, because I work a lot with ReactJS and NextJS and sometimes it is important to learn quickly, that a new version has been released. GitHub provides such feeds for public repositories.
  
-As I [mentioned before](h2-scene.md#feed-reader), I started using feed reader a while ago. I noticed that my daily "tech news" routine became much more efficient. I simply watch through the feed and as before decide what to read more thoroughly, but now it takes less time. However, there are downsides. Sometimes it can be too much information even to quickly scroll through. Not every source that I typically follow provides RSS/Atom feed. Some entries are very brief about the content or have no summary at all and I need to check the site if that article is something that I really need to read. Nevertheless, the reader gives a very nice experience, because I'm less distracted.
+As I [mentioned before](h2-scene.md#f-feed-reader), I started using feed reader a while ago. I noticed that my daily "tech news" routine became much more efficient. I simply watch through the feed and as before decide what to read more thoroughly, but now it takes less time. However, there are downsides. Sometimes it can be too much information even to quickly scroll through. Not every source that I typically follow provides RSS/Atom feed. Some entries are very brief about the content or have no summary at all and I need to check the site if that article is something that I really need to read. Nevertheless, the reader gives a very nice experience, because I'm less distracted.
 
 
 ## f. Port scan
 
-For lab purposes I'm using a [VM with Kali](h1-cyber-science.md#installing-linux-on-a-virtual-machine), so there was no need to install `nmap`, since it is pre-installed in Kali.
+For lab purposes I'm using a [VM with Kali](h1-cyber-science.md#e-installing-linux-on-a-virtual-machine), so there was no need to install `nmap`, since it is pre-installed in Kali.
 
 <figure>
   <img src="assets/images/nmap-0.png" alt="Kali dashboard shows nmap found already installed in system" width="640" />
@@ -139,9 +139,8 @@ Scanning the ports this time showed another change in the output, as seen on Fig
   <figcaption><em>Figure 8. Ports 22 and 80 are open.</em></figcaption>
 </figure>
 
-## Voluntary bonuses
-
-### g. Identify a port scan against Apache
+## g. Identify a port scan against Apache
+{: .voluntary}
 
 Next, I opened another terminal window and read the Apache access log with this command:
 
@@ -167,7 +166,8 @@ This means that Apache recorded that the Nmap scanner, and not a regular browser
   <figcaption><em>Figure 10. Nmap requests logged in Apache log.</em></figcaption>
 </figure>
 
-### h. Modify nmap scan
+## h. Modify nmap scan
+{: .voluntary}
 
 All previous scans were performed in an open manner. This time I ran the scan with a different parameter:
 
@@ -190,7 +190,6 @@ Reading the Apache log again showed that Apache didn't log the last scan. The mo
 </figure>
 
 What happened is that with the `-sS` parameter, `nmap` reached the target but never completed a connection and stopped it, leaving no traces in Apache's log. Even though this scan does not attempt OS detection, it still disclosed which ports were open and which protocol they used.
-
 
 ## References
 

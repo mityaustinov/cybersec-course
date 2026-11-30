@@ -220,3 +220,13 @@ body.home .site-footer {
 .markdown-body :is(h1, h2, h3, h4, h5, h6)[id] {
   scroll-margin-top: 1rem;
 }
+
+/* Voluntary (bonus) task marker: tag a heading with {: .voluntary} */
+.markdown-body :is(h2, h3).voluntary::after {
+  content: "voluntary";
+  margin-left: 0.5em;
+  font-size: 0.55em;
+  font-weight: 400;
+  vertical-align: super;
+  color: #888;
+}

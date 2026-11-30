@@ -13,14 +13,14 @@
 ## Voluntary tasks
 
 ### H1_CyberScience
-- [Email alert](h1-cyber-science.md#email-alert)
-- [Installing Linux on a virtual machine](h1-cyber-science.md#installing-linux-on-a-virtual-machine)
-- [Technical puzzle](h1-cyber-science.md#technical-puzzle)
+- [d. Email alert](h1-cyber-science.md#d-email-alert)
+- [e. Installing Linux on a virtual machine](h1-cyber-science.md#e-installing-linux-on-a-virtual-machine)
+- [f. Technical puzzle](h1-cyber-science.md#f-technical-puzzle)
 
 ### H2_Scene
-- [Install Debian](h2-scene.md#install-debian)
-- [Feed reader](h2-scene.md#feed-reader)
-- [More content](h2-scene.md#more-content)
+- [e. Install Debian](h2-scene.md#e-install-debian)
+- [f. Feed reader](h2-scene.md#f-feed-reader)
+- [g. More content](h2-scene.md#g-more-content)
 
 ### H3_CyberLab
 - [c. Crack](h3-cyber-lab.md#c-crack)

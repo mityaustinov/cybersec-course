@@ -16,7 +16,7 @@
   sudo apt-get upgrade
   ```
 * **Personal notes:**
-  * I'm using a Mac, so I use [UTM](https://getutm.app/) to create virtual machines (see [h1](h1-cyber-science.md#installing-linux-on-a-virtual-machine) and [h2](h2-scene.md#install-debian)).
+  * I'm using a Mac, so I use [UTM](https://getutm.app/) to create virtual machines (see [h1](h1-cyber-science.md#e-installing-linux-on-a-virtual-machine) and [h2](h2-scene.md#e-install-debian)).
   * In UTM, the ISO must be removed from the virtual CD/DVD drive after installation, so that the installed Linux starts on the next boot instead of the installer.
 
 ### Command Line Basics Revisited
@@ -44,15 +44,15 @@
 
 ## a. Hello, Friend: A Security Mindset Through Mr. Robot 
 
-Presentation is scheduled on December 12, 2026, w50.
+Presentation is scheduled on December 9, 2026, w50.
 
 ## b. Linux
 
-I have installed Linux, [Kali](h1-cyber-science.md#installing-linux-on-a-virtual-machine) and [Debian](h2-scene.md#install-debian) as voluntary tasks for homeworks [h1](h1-cyber-science.md#voluntary-bonus-tasks) and [h2](h2-scene.md#voluntary-tasks).
+I have installed Linux, [Kali](h1-cyber-science.md#e-installing-linux-on-a-virtual-machine) and [Debian](h2-scene.md#e-install-debian) as voluntary tasks for homeworks [h1](h1-cyber-science.md) and [h2](h2-scene.md).
 
-## Voluntary bonuses
 
-### c. Crack. 
+## c. Crack. 
+{: .voluntary}
 
 First I identified hash type
 
@@ -91,11 +91,13 @@ UPD: **Personal notes**
   * Provided hash was for practice only. Having the means to get someone's password doesn't make it right to do so. Whether you can see someone typing their password or you have access to leaked hashes, the ethical move would be not to use it. Just as a decent person turns their eyes from a screen when someone types a PIN or password, a decent person with the skills to crack a hash chooses not to, unless they have permission.
   * Hashing protects stored passwords, so a leaked database doesn't immediately reveal them. On its own it's weaker than it used to be, because fast hashes like MD5 can be brute-forced quickly. Adding a unique "salt" to each password is a standard improvement.
 
-### d. John the Ripper
+## d. John the Ripper
+{: .voluntary}
 
 Coming soon.
 
-### e. The other John
+## e. The other John
+{: .voluntary}
 
 Comimng soon.
 

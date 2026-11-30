@@ -1,8 +1,6 @@
 # H2_Scene
 
-## Following the scene 
-
-### Podcast
+## a. Podcast
 
 I listened to [Episode 144: Rachel](https://darknetdiaries.com/episode/144/) of the Darknet Diaries podcast. Frankly, I listened to this particular episode when it was released in April 2024, because I follow the podcast, and listened to it again for this task. I chose specifically this one because I like the subject of social engineering, and this episode shows explicitly that if an ethical hacker with good intentions can do such tricks to their targets, differently motivated bad guys can do much more damage.
 
@@ -26,7 +24,7 @@ Jack then explains that he is narrating the episode already for several minutes 
 
 💡 An attacker who understands human psychology can convince other people of their good intentions and overcome even security policies. Policies are only as strong as the people who follow them.
 
-### Blog
+## b. Blog
 
 I read [The Current Landscape of OAuth Attacks](https://unit42.paloaltonetworks.com/current-landscape-oauth-attacks/) (Kaleli, Marty, Starov & He 2026) from the Unit 42 blog. The title caught my attention, because I'm interested in the authentication/authorization subject, and for a developer knowing what threats OAuth can be exposed to is interesting and important.
 
@@ -44,14 +42,14 @@ I read [The Current Landscape of OAuth Attacks](https://unit42.paloaltonetworks.
 
 💡 Regardless of how advanced the attacker's toolset is and how sophisticated the countermeasures are, in most of these attacks the weakest point is the human. In the first place, it is the user who is being hacked, not the authorization flow.
 
-### Science
+## c. Science that
 
-Below are the connections showing how the reviewed article [from h1](h1-cyber-science.md#review-of-the-article) links to the podcast episode and the blog article. 
+Below are the connections showing how the reviewed article [from h1](h1-cyber-science.md#b-review-the-review) links to the podcast episode and the blog article. 
 
 The connections are laid out as in the following example:
 
 * **Connection**
-  - [h1 review](h1-cyber-science.md#review-of-the-article)
+  - [h1 review](h1-cyber-science.md#b-review-the-review)
   - Darknet Diaries, ep. 144
   - Unit 42 blog
 
@@ -79,15 +77,14 @@ The connections are laid out as in the following example:
 
 ---
 
-## Debian
+## d. Download Debian
 
 - Downloaded Debian 13 (Trixie) for 64-bit PC (amd64): [https://www.debian.org/download](https://www.debian.org/download)
 
-## Voluntary tasks
+## e. Install Debian
+{: .voluntary}
 
-### Install Debian
-
-- UTM Virtual machine software was [downloaded and installed](h1-cyber-science.md#installing-linux-on-a-virtual-machine) previously.
+- UTM Virtual machine software was [downloaded and installed](h1-cyber-science.md#e-installing-linux-on-a-virtual-machine) previously.
 - Created virtual machine using Debian image.
 
 <figure>
@@ -100,7 +97,8 @@ The connections are laid out as in the following example:
   <figcaption><em>Figure 2. Debian desktop with Terminal window opened</em></figcaption>
 </figure>
 
-### Feed reader
+## f. Feed reader
+{: .voluntary}
 
 I have downloaded and installed [NetNewsWire](https://netnewswire.com/) RSS reader and subscribed to several feeds. I must admit, surfing through all recent updates became extremely convinient; I have no excuse why I didn't use RSS feed readers before.
 
@@ -109,7 +107,8 @@ I have downloaded and installed [NetNewsWire](https://netnewswire.com/) RSS read
   <figcaption><em>Figure 3. NetNewsWire interface with list of subscriptions.</em></figcaption>
 </figure>
 
-### More content
+## g. More content
+{: .voluntary}
 
 * Rhysider 2026: [Darknet Diaries, Episode 181: Ricky](https://darknetdiaries.com/episode/181/). Published 20.10.2026.
 * Unit 42 2026: [Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619](https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/). Unit 42, Palo Alto Networks. Published 29.10.2026.
