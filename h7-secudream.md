@@ -1,6 +1,6 @@
 # H7_SecuDream
 
-## a. Cyber security course ... of my dreams.
+## a. Cyber security course ... of my dreams
 
 It is challenging to think of something more interesting than the Cyber Security course we are going through, but it will be a nice brain gymnastics to reflect on this.
 

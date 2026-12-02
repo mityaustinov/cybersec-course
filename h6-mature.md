@@ -1,8 +1,8 @@
 # H6_Mature
 
-## x. Read and summarize (With some bullet points. No tests on computer required.)
+## x. Read and summarize
 
-### Traficom Cybermeter User guide:
+### Traficom Cybermeter User guide
 
 #### Assessment process
 
