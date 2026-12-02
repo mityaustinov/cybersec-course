@@ -47,11 +47,11 @@ The course program will include special presentations by cyber security professi
 
 * **Mikko Hyppönen,** Finnish security researcher's career path in cyber security and real-life security battle stories.
 
-* **David Bombal,** [YouTube blogger and cybersec enthusiast](https://www.youtube.com/davidbombal) About his favourite physical hacking tools (+ demo in a safe environment, of course), and workshop on how to build one on Arduino board. 
+* **David Bombal,** [YouTube blogger and cybersec enthusiast](https://www.youtube.com/davidbombal). About his favourite physical hacking tools (+ demo in a safe environment, of course), and workshop on how to build one on Arduino board. 
 
 <small>Leaving the box. And reality.</small>
 
-* **T-Bug,** Cyberpunk 2077 character. The price of being a cybercriminal. Future network-breaching techniques techniques, while Netwatch (Traficom) is watching.
+* **T-Bug,** Cyberpunk 2077 character. The price of being a cybercriminal. Future network-breaching techniques, while Netwatch (Traficom) is watching.
 
 * **Wintermute,** William Gibson's [Neuromancer](https://williamgibsonbooks.com/) character on how AI changed social engineering.
 
