@@ -25,7 +25,7 @@ The purpose of this course is to give a student or anyone interested in the subj
 * **How should passwords, logins and secret keys be handled?** Common mistakes and good practices.
 * **How has AI changed manipulation and scams?** Special guest session.
 * **How an attack can be noticed and what to do then?** Logs, detection and first response.
-* **How do I explain all this to my boss?** Explain the importance of all this to non-technical people.
+* **How do I explain all this to my boss?** Communicate the importance of all this to non-technical people.
 
 ### Exercises
 
@@ -37,9 +37,9 @@ The purpose of this course is to give a student or anyone interested in the subj
 
 In addition to an overview of major frameworks, the course will look into the following models:
 
-[MITRE ATT&CK](https://attack.mitre.org/). Catalog of attacker techniques. 
-[MITRE D3FEND](https://d3fend.mitre.org/). Catalog of defensive techniques
-STRIDE. Threat modeling.
+* [MITRE ATT&CK](https://attack.mitre.org/). Catalog of attacker techniques. 
+* [MITRE D3FEND](https://d3fend.mitre.org/). Catalog of defensive techniques
+* STRIDE. Threat modeling.
 
 ### Visitors, special events
 
@@ -64,8 +64,6 @@ The course program will include special presentations by cyber security professi
 ### Rationale
 
 As a web developer I was interested in cyber security in general for a long time and practicing secure coding is an expected approach in the industry. I gathered basic knowledge from readings, blogs and podcasts, as well as company trainings. However all this professional and hobby knowledge was scattered and unstructured. My ideal dream course will give me a comprehensive understanding of many aspects of cyber security and structure the knowledge for the best outcome.
-
-One thread ties the course together: seeing myself as an attacker would. Several sessions (OSINT, "hack yourself", AI manipulation) build toward noticing when I am the target, not just protecting systems. That mindset is the thing I most wanted to develop deliberately.
 
 ## References
 
