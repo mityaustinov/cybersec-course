@@ -1,16 +1,21 @@
 # H8_Bonus
 
 ## Improved
+{: .voluntary}
 
-### H1_CyberSciemse
-- one
-- two
+### H3_CyberLab
+Added personal notes after cross evaluation:
+- [How to Install Linux to Virtualbox?](h3-cyber-lab.md#how-to-install-linux-to-virtualbox): notes on using UTM on a Mac
+- [Command Line Basics Revisited](h3-cyber-lab.md#command-line-basics-revisited): notes on the filesystem hierarchy and further commands
+- [c. Crack](h3-cyber-lab.md#c-crack): notes on the ethics of password cracking and on hashing and salting
 
-### H2_Scene
-- one
-- two
+### H6_Mature
+Added source references to the text after cross evaluation:
+- [x. Read and summarize](h6-mature.md#x-read-and-summarize): page references to the Traficom Cybermeter User guide and the spreadsheet for the assessment process, maturity model, maturity report and spreadsheet summaries
+- [a. Make-belief analysis](h6-mature.md#a-make-belief-analysis): reference to Cybermeter's rating rules and response options
 
 ## Voluntary tasks
+{: .voluntary}
 
 ### H1_CyberScience
 - [d. Email alert](h1-cyber-science.md#d-email-alert)
@@ -36,11 +41,15 @@
 - [e. Cryptopals](h5-alice-and-bob.md#e-cryptopals) (coming soon)
 
 ### H6_Mature
-- one
-- two
+No voluntary tasks in this assignment.
 
 ### H7_SecuDream
-- one
-- two
+No voluntary tasks in this assignment.
+
+### H8_Bonus
+- [Improved](#improved)
+- [Voluntary tasks](#voluntary-tasks)
 
 ## References
+
+* Karvinen, T. 2026. Cyber Security – 2026 late autumn, homework h8 Bonus. Accessed 4.12.2026. [https://terokarvinen.com/cyber-security/#h8-bonus](https://terokarvinen.com/cyber-security/#h8-bonus).
