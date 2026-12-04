@@ -18,7 +18,7 @@ Added source references to the text after cross evaluation:
 {: .voluntary}
 
 ### H0_HelloFriend!
-- [H0_HelloFriend!](h0-hello-friend.md): the whole assignment is voluntary
+- [H0_HelloFriend!](h0-hello-friend.md)
 
 ### H1_CyberScience
 - [d. Email alert](h1-cyber-science.md#d-email-alert)
