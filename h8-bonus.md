@@ -17,6 +17,9 @@ Added source references to the text after cross evaluation:
 ## Voluntary tasks
 {: .voluntary}
 
+### H0_HelloFriend!
+- [H0_HelloFriend!](h0-hello-friend.md): the whole assignment is voluntary
+
 ### H1_CyberScience
 - [d. Email alert](h1-cyber-science.md#d-email-alert)
 - [e. Installing Linux on a virtual machine](h1-cyber-science.md#e-installing-linux-on-a-virtual-machine)

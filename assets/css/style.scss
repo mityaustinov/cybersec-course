@@ -222,7 +222,7 @@ body.home .site-footer {
 }
 
 /* Voluntary (bonus) task marker: tag a heading with {: .voluntary} */
-.markdown-body :is(h2, h3).voluntary::after {
+.markdown-body :is(h1, h2, h3).voluntary::after {
   content: "voluntary";
   margin-left: 0.5em;
   font-size: 0.55em;
