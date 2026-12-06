@@ -1,4 +1,5 @@
 # H8_Bonus
+{: .voluntary}
 
 ## Improved
 {: .voluntary}
