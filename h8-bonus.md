@@ -1,5 +1,4 @@
 # H8_Bonus
-{: .voluntary}
 
 ## Improved
 {: .voluntary}
@@ -24,7 +23,7 @@ Added source references to the text after cross evaluation:
 Made the links more visible after cross evaluation:
 - [Voluntary tasks](#voluntary-tasks) and the list above: every item now shows its full URL as plain text below the link, and the homework headings link to their reports
 
-The evaluator reported that the links were missing. They were already there as clickable links in the first submitted version, but for some reason the evaluator didn't see them. Perhaps they read a copy of the text with the formatting stripped out. Printing the full address under each item means the links survive even then.
+The evaluator reported that the links were missing. They were already there as clickable links in the first submitted version, but for some reason the evaluator didn't see them. Perhaps they read a copy of the text with the formatting stripped out. This update is printing the full address.
 
 ## Voluntary tasks
 {: .voluntary}
