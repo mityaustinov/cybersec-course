@@ -3,6 +3,11 @@
 ## Improved
 {: .voluntary}
 
+### [H1_CyberScience](https://mityaustinov.github.io/cybersec-course/h1-cyber-science.html)
+Extended the threat model:
+- [c. Threat modelling quickrun](https://mityaustinov.github.io/cybersec-course/h1-cyber-science.html#c-threat-modelling-quickrun): stated the assumptions behind the numbers, added controls for the biggest risk with a justified likelihood reduction, calculated the residual risk and explained why it is acceptable, and briefly treated the fake invoice risk\
+  <https://mityaustinov.github.io/cybersec-course/h1-cyber-science.html#c-threat-modelling-quickrun>
+
 ### [H3_CyberLab](https://mityaustinov.github.io/cybersec-course/h3-cyber-lab.html)
 Added personal notes after cross evaluation:
 - [How to Install Linux to Virtualbox?](https://mityaustinov.github.io/cybersec-course/h3-cyber-lab.html#how-to-install-linux-to-virtualbox): notes on using UTM on a Mac\

@@ -80,26 +80,52 @@ NetStore, a large online and offline store that sells electronics and home appli
 ### Crown jewels
 * **Data:** Customer database (names, addresses, phone numbers, order history). Online payments go through an external payment provider.
 * **Business continuity:** Online store, CRM and ERP systems must be running. One day offline costs about 1.4 million euros in lost sales.
-* **Reputation:** customers trust the company their personal data. A data leak would damage trust and make customers consider buying from competitors or send directly to them.
+* **Reputation:** customers trust the company with their personal data. A data leak would damage that trust and push customers toward competitors.
 * **Money:** company bank accounts and payments to suppliers.
 
 ### Bad guys
-Cybercriminals who want to get customer data to sell or to damage the company, or get money through fake invoices.
+Cybercriminals who want to steal customer data to sell, damage the company, or get money through fake invoices.
 
-* **Capability:** high. Phishing kits and “phishing-as-a-service” make attacks cheap and easy.
-* **Opportunity:** employee names and roles are easy to find in LinkedIn or other open channels. Customer service and finance department daily handle large amounts of emails and and some employee accounts don't have phishing-resistant multi-factor authentication (MFA).
+* **Capability:** high. Phishing kits and "phishing-as-a-service" make attacks cheap and easy.
+* **Opportunity:** employee names and roles are easy to find on LinkedIn or other open channels. Customer service and finance handle large volumes of email daily, and some employee accounts don't have phishing-resistant multi-factor authentication (MFA).
 * **Intent:** profit.
-* **Why NetStore?** NetStore is a well-known brand with millions of customers’ personal data. Stolen data is rich and valuable and the public reaction makes extortion more likely to succeed.
-  
-### Risks (likelihood x impact = expected value per year)
+* **Why NetStore?** NetStore is a well-known brand holding millions of customers' personal data. Stolen data is rich and valuable, and the likely public reaction makes extortion more likely to succeed.
 
-1. Phishing steals an employee’s credentials, attacker then accesses the customer database, which leads to data leak.\
-The impact would include incident response, lost customers and GDPR fine.\
-10 % x 8 000 000 € = 800 000 €
-2. Fake invoice. An attacker pretends to be a known supplier and requests finance to pay to a new bank account.\
-20 % x 300 000 € = 60 000 €
+### A note on the numbers (assumptions)
+The probabilities and euro amounts below are **my own assumptions** for this exercise, based on public reporting and reasoning, not measured data from NetStore. They are order-of-magnitude estimates meant to **rank** the risks and guide decisions, not precise predictions. I keep them deliberately conservative and round.
 
-Biggest is the Risk 1, the phishing based data leak. It's expected value would be 800 000 € per year.
+### Risks (likelihood × impact = expected value per year)
+
+1. Phishing steals an employee's credentials; the attacker then reaches the customer database, causing a data leak.\
+Impact includes incident response, lost customers and a GDPR fine.\
+**10 % × 8 000 000 € = 800 000 €**
+2. Fake invoice. An attacker impersonates a known supplier and asks finance to pay a new bank account.\
+**20 % × 300 000 € = 60 000 €**
+
+The biggest risk is **Risk 1**, the phishing-based data leak, with an expected value of **800 000 € per year**. The treatment below focuses on it.
+
+### Controls and residual risk (Risk 1)
+
+**Controls:**
+* **Phishing-resistant MFA** (FIDO2 security keys / passkeys) for every account that can reach the customer database (customer service, finance, IT, admins).
+* **Least privilege** on the database: each role sees only the records it needs; bulk export is restricted and needs separate authorisation.
+* **Logging and alerting** on unusual access (large reads or exports, logins from new locations).
+* **Awareness training and phishing simulations** as a supporting control only.
+
+**Justification of the likelihood reduction (10 % → ~2 %):**\
+Credential phishing works by capturing a username and password — and, through a real-time proxy, even one-time codes — on a fake login page. Phishing-resistant MFA is cryptographically bound to the real site's origin, so a phishing page cannot relay the login: the main path for Risk 1 is largely closed. Least privilege and export limits mean a single compromised account may not even reach the full database, and monitoring raises the chance of catching mass exfiltration early. I therefore estimate the annual likelihood falls from about **10 % to about 2 %**. I keep it at 2 % rather than near zero on purpose, because paths remain: help-desk social engineering to reset MFA, a malicious or careless insider, or a flaw in the store/CRM itself. I do not credit training with much of the reduction, since its effect is weak and fades (consistent with my h1 review).
+
+**Residual risk:**\
+**2 % × 8 000 000 € = 160 000 € per year** (down from 800 000 €).
+
+**Why the residual risk is acceptable:**
+* The control is clearly worth it: a one-off rollout of security keys for ~800 staff plus setup is on the order of tens of thousands of euros, against an expected-loss reduction of about **640 000 € per year**.
+* The remaining 160 000 € per year is about **0.03 % of annual revenue** (500 M€), within what a company this size can carry, and no control removes risk completely.
+* Reducing it further would need disproportionate effort for a small extra gain (diminishing returns).
+* The residual is **accepted by management as the risk owner**, monitored through logging, and reviewed periodically (yearly, or after any incident).
+
+### Risk 2 (fake invoice), briefly
+Out-of-band verification (call a known supplier number) for any change of bank details, plus dual approval for payments above a threshold. These attack the opportunity rather than a login, so I estimate likelihood falls from **20 % to about 5 %**: residual **5 % × 300 000 € = 15 000 € per year**, accepted on the same basis.
 
 ### META
 #### Mitigate
