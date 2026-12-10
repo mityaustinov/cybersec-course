@@ -87,45 +87,27 @@ NetStore, a large online and offline store that sells electronics and home appli
 Cybercriminals who want to steal customer data to sell, damage the company, or get money through fake invoices.
 
 * **Capability:** high. Phishing kits and "phishing-as-a-service" make attacks cheap and easy.
-* **Opportunity:** employee names and roles are easy to find on LinkedIn or other open channels. Customer service and finance handle large volumes of email daily, and some employee accounts don't have phishing-resistant multi-factor authentication (MFA).
+* **Opportunity:** employee names and roles are easy to find on LinkedIn. Customer service and finance handle large volumes of email daily, and some accounts don't have phishing-resistant multi-factor authentication (MFA).
 * **Intent:** profit.
-* **Why NetStore?** NetStore is a well-known brand holding millions of customers' personal data. Stolen data is rich and valuable, and the likely public reaction makes extortion more likely to succeed.
-
-### A note on the numbers (assumptions)
-The probabilities and euro amounts below are **my own assumptions** for this exercise, based on public reporting and reasoning, not measured data from NetStore. They are order-of-magnitude estimates meant to **rank** the risks and guide decisions, not precise predictions. I keep them deliberately conservative and round.
+* **Why NetStore?** A well-known brand holding millions of customers' data. Stolen data is valuable, and the public reaction makes extortion more likely to succeed.
 
 ### Risks (likelihood × impact = expected value per year)
 
-1. Phishing steals an employee's credentials; the attacker then reaches the customer database, causing a data leak.\
-Impact includes incident response, lost customers and a GDPR fine.\
+*The percentages and euro amounts below are my own assumptions for this exercise, not measured data. They are rough estimates meant to rank the risks.*
+
+1. Phishing steals an employee's credentials; the attacker reaches the customer database, causing a data leak (incident response, lost customers, GDPR fine).\
 **10 % × 8 000 000 € = 800 000 €**
-2. Fake invoice. An attacker impersonates a known supplier and asks finance to pay a new bank account.\
+2. Fake invoice. An attacker impersonates a supplier and asks finance to pay a new bank account.\
 **20 % × 300 000 € = 60 000 €**
 
-The biggest risk is **Risk 1**, the phishing-based data leak, with an expected value of **800 000 € per year**. The treatment below focuses on it.
+The biggest risk is **Risk 1**, at 800 000 € per year.
 
-### Controls and residual risk (Risk 1)
+### What to do about the biggest risk
+Add **phishing-resistant MFA (passkeys / security keys)** for all accounts that can reach the customer database.
 
-**Controls:**
-* **Phishing-resistant MFA** (FIDO2 security keys / passkeys) for every account that can reach the customer database (customer service, finance, IT, admins).
-* **Least privilege** on the database: each role sees only the records it needs; bulk export is restricted and needs separate authorisation.
-* **Logging and alerting** on unusual access (large reads or exports, logins from new locations).
-* **Awareness training and phishing simulations** as a supporting control only.
-
-**Justification of the likelihood reduction (10 % → ~2 %):**\
-Credential phishing works by capturing a username and password — and, through a real-time proxy, even one-time codes — on a fake login page. Phishing-resistant MFA is cryptographically bound to the real site's origin, so a phishing page cannot relay the login: the main path for Risk 1 is largely closed. Least privilege and export limits mean a single compromised account may not even reach the full database, and monitoring raises the chance of catching mass exfiltration early. I therefore estimate the annual likelihood falls from about **10 % to about 2 %**. I keep it at 2 % rather than near zero on purpose, because paths remain: help-desk social engineering to reset MFA, a malicious or careless insider, or a flaw in the store/CRM itself. I do not credit training with much of the reduction, since its effect is weak and fades (consistent with my h1 review).
-
-**Residual risk:**\
-**2 % × 8 000 000 € = 160 000 € per year** (down from 800 000 €).
-
-**Why the residual risk is acceptable:**
-* The control is clearly worth it: a one-off rollout of security keys for ~800 staff plus setup is on the order of tens of thousands of euros, against an expected-loss reduction of about **640 000 € per year**.
-* The remaining 160 000 € per year is about **0.03 % of annual revenue** (500 M€), within what a company this size can carry, and no control removes risk completely.
-* Reducing it further would need disproportionate effort for a small extra gain (diminishing returns).
-* The residual is **accepted by management as the risk owner**, monitored through logging, and reviewed periodically (yearly, or after any incident).
-
-### Risk 2 (fake invoice), briefly
-Out-of-band verification (call a known supplier number) for any change of bank details, plus dual approval for payments above a threshold. These attack the opportunity rather than a login, so I estimate likelihood falls from **20 % to about 5 %**: residual **5 % × 300 000 € = 15 000 € per year**, accepted on the same basis.
+* **Why the likelihood drops:** these keys are tied to the real site, so a phishing page cannot reuse the login even if the password is stolen. That closes the main path, so I estimate the likelihood falls from **10 % to about 2 %**. I keep it at 2 %, not zero, because other paths remain (MFA reset tricks, insiders).
+* **Residual risk:** 2 % × 8 000 000 € = **160 000 € per year**.
+* **Why this is acceptable:** the keys cost far less than the 640 000 € yearly reduction they bring, the remaining 160 000 € is about 0.03 % of revenue, and management accepts and monitors it rather than spending much more for a small extra gain.
 
 ### META
 #### Mitigate
